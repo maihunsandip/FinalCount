@@ -48,11 +48,10 @@ finalcount/
    npm install
    ```
 
-3. Create a `.env` file in the server directory with:
-   ```
-   MONGODB_URI=your_mongodb_uri
-   JWT_SECRET=your_jwt_secret
-   PORT=5000
+3. Create a `.env` file in the server directory by copying the example and filling in values:
+   ```bash
+   cp server/.env.example server/.env
+   # then edit server/.env and set a strong JWT_SECRET before running in production
    ```
 
 4. Start the development servers:
