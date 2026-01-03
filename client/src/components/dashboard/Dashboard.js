@@ -54,7 +54,8 @@ const Dashboard = () => {
             'x-auth-token': localStorage.getItem('token')
           }
         };
-        const res = await axios.get('http://192.168.93.173:3001/api/user/life-expectancy', config);
+        const API_URL = process.env.REACT_APP_API_URL || 'http://localhost:3001';
+        const res = await axios.get(`${API_URL}/api/user/life-expectancy`, config);
         setLifeData(res.data);
         setLoading(false);
       } catch (err) {
